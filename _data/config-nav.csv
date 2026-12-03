@@ -1,11 +1,11 @@
 display_name,stub,dropdown_parent
-Home,/
-Browse,/browse.html
-Subjects,/subjects.html
-Locations,/locations.html
-Map,/map.html
-Timeline,/timeline.html
-Data,/data.html
-About..
-About this project,/about.html
-Collection Context,/collection-context.html
+Home,/,
+Browse,/browse.html,
+Subjects,/subjects.html,
+Locations,/locations.html,
+Map,/map.html,
+Timeline,/timeline.html,
+Data,/data.html,
+About..,,
+About this project,/about.html,About..
+Collection Context,/collection-context.html,About..
