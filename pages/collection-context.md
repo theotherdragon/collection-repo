@@ -14,4 +14,4 @@ The project explores more than timelines, it also explores the stories behind th
 
 # What can I word cloud teach us about accessibility?
 
-{% include feature/cloud.html fields="subject; location" min=2 %}
+{% include feature/cloud.html fields="subject;location" min=2 %}
