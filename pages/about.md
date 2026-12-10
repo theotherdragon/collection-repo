@@ -110,7 +110,7 @@ The voucher request log (ptx020) was received pre-redacted by the donor. The ora
 
 To cite this collection:
 
-> *The Privatization of Paratransit: A Digital Archive of Disability Transportation in Santa Clara County, 1977–2026.* [Curator name]. CollectionBuilder digital collection, [year]. [repository URL].
+> *The Privatization of Paratransit: A Digital Archive of Disability Transportation in Santa Clara County, 1977–2026.* Josephine Gazay. CollectionBuilder digital collection, 2026. https://theotherdragon.github.io/collection-repo.
 
 To cite an individual item, use the item's `objectid` and the collection citation above. See individual item pages for item-specific source credits.
 
