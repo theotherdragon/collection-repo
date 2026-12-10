@@ -28,12 +28,13 @@ For the analytical narrative connecting these items, see the Collection Context 
 
 | Category | Items | Date Range | Description |
 |---|---|---|---|
-| Federal Policy | ptx010–ptx012 | 1973–1990 | ADA statute, Section 504 regulations, FTA Title VI circular |
-| State/Local Policy | ptx013–ptx018 | 2022–2026 | CA DMV handbook, VTA Rider's Guide, VTA Board agenda, VTA budget, DHCS Medical Transportation Manual, DHCS audit of SCFHP |
-| JustGo! Business Records | ptx002–ptx005, ptx009, ptx019, ptx020 | 2016–2026 | Standard Operating Procedures, dispatch records, Yellow Checker Cab voucher, oral history, voucher request log |
-| Activist/Media | ptx006–ptx008, ptx021–ptx024 | 1977–2026 | Gang of 19 documentary, Gang of 19 photograph, ADAPT Las Vegas protest photograph, 504 sit-in photograph, ADAPT "Incitement" newsletter, ADA signing ceremony video, NBC Bay Area fraud investigation |
+| Federal Policy | ptx010 - ptx012 | 1973 – 1990 | ADA statute, Section 504 regulations, FTA Title VI circular |
+| State/Local Policy | ptx013 – ptx018 | 2022 – 2026 | CA DMV handbook, VTA Rider's Guide, VTA Board agenda, VTA budget, DHCS Medical Transportation Manual, DHCS audit of SCFHP |
+| JustGo! Business Records | ptx002 – ptx005, ptx009, ptx019, ptx020 | 2016 – 2026 | Standard Operating Procedures, dispatch records, Yellow Checker Cab voucher, oral history, voucher request log |
+| Activist/Media | ptx006 – ptx008, ptx021 – ptx024 | 1977 – 2026 | Gang of 19 documentary, Gang of 19 photograph, ADAPT Las Vegas protest photograph, 504 sit-in photograph, ADAPT "Incitement" newsletter, ADA signing ceremony video, NBC Bay Area fraud investigation |
 
-The collection is geographically concentrated in Santa Clara County, California, with additional items from San Francisco (the 504 sit-in), Denver (the Gang of 19 and ADAPT), Washington, D.C. (the ADA signing), and Sacramento (DHCS regulatory documents). The geographic distribution is visible on the [collection map](/map.html).
+
+The collection is geographically concentrated in Santa Clara County, California, with additional items from San Francisco (the 504 sit-in), Denver (the Gang of 19 and ADAPT), Washington, D.C. (the ADA signing), and Sacramento (DHCS regulatory documents). The geographic distribution is visible on the [collection map](/collection-repo/map.html)
 
 ---
 
@@ -55,7 +56,6 @@ The collection is indexed under the following controlled vocabulary and topical 
 - **ADAPT (Organization)**
 - **Gang of 19 (Denver, Colo.)**
 
-Additional subject terms are assigned at the item level. Browse all subjects in the [subject cloud](/subjects.html) or filter by topic using the [faceted browse](/browse.html#facets).
 
 ---
 
