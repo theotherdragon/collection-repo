@@ -59,3 +59,65 @@ The collection is indexed under the following controlled vocabulary and topical 
 
 ---
 
+## Rights and Access
+
+The collection contains items under multiple rights regimes. Each item's specific rights statement is recorded in the `rights` and `rightsstatement` fields of the item metadata. The rights landscape is as follows:
+
+| Rights Category | Items | Rights Statement |
+|---|---|---|
+| U.S. government work (public domain) | ptx010–ptx012 | No Known Copyright (NoC-US) |
+| California government work (public display) | ptx013–ptx018 | In Copyright (InC) — educational use |
+| Gazay family records (CC BY-NC 4.0) | ptx002–ptx005, ptx019, ptx020 | Creative Commons Attribution-NonCommercial 4.0 |
+| Archival reproduction (institutional) | ptx007, ptx008, ptx021 | In Copyright (InC) — reproduction permission obtained |
+| Movement organization publication | ptx022 | In Copyright (InC) — educational use |
+| News media (linked) | ptx024 | In Copyright (InC) — linked under fair use |
+| Government event coverage (embedded) | ptx023 | In Copyright (InC) — embedded via YouTube |
+
+Researchers seeking to reproduce items beyond educational fair use should contact the rights holder identified in each item's `source` field. For the Gazay family records, contact the project curator. For archival reproductions, contact the Denver Public Library (photosales@denverlibrary.org) or the Bancroft Library, UC Berkeley (bancroft@library.berkeley.edu). For ADAPT materials, contact ADAPT through their official website.
+
+---
+
+## Technical Specifications
+
+**Platform:** CollectionBuilder (Jekyll-based static site generator)
+**Hosting:** GitHub Pages
+**Metadata schema:** Dublin Core with CollectionBuilder extensions (`objectid`, `filename`, `youtubeid`, `vimeoid`, `location`, `latitude`, `longitude`, `sector`, `document_function`, `access_theme`)
+**Metadata format:** CSV (`_data/metadata.csv`)
+**Item count:** 24
+**Date range:** 1977–2026
+**Languages:** English
+**File formats:** PDF, JPEG, MP4 (YouTube embed), HTML (external links)
+
+The collection follows CollectionBuilder's standard data model. Each item has a unique `objectid` (ptx001–ptx024) and is described through a consistent set of fields. Items with `youtubeid` values (ptx006, ptx019, ptx023) are embedded via YouTube rather than stored as local files. Items without local files (ptx023, ptx024) are linked to their external sources.
+
+---
+
+## Data Governance
+
+All JustGo! business records (ptx002–ptx005, ptx009, ptx019, ptx020) were reviewed for personally identifiable information before inclusion. The following categories of information were redacted:
+
+- Patient names and addresses
+- Patient medical information and appointment details
+- Driver names and employee identifiers
+- Personal phone numbers and contact information
+- Non-public agency identifiers and internal account numbers
+
+The voucher request log (ptx020) was received pre-redacted by the donor. The oral history interview (ptx019) was conducted with informed consent of the interviewee. No unredacted versions of any item are retained in the collection.
+
+---
+
+## Citation
+
+To cite this collection:
+
+> *The Privatization of Paratransit: A Digital Archive of Disability Transportation in Santa Clara County, 1977–2026.* [Curator name]. CollectionBuilder digital collection, [year]. [repository URL].
+
+To cite an individual item, use the item's `objectid` and the collection citation above. See individual item pages for item-specific source credits.
+
+---
+
+## Contact
+
+For questions about this collection, reproduction requests, or research access, contact: [curator contact information].
+
+For the analytical narrative connecting these items, see the [Collection Context](/collection-repo/collection-context.html) page.
