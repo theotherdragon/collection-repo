@@ -118,6 +118,6 @@ To cite an individual item, use the item's `objectid` and the collection citatio
 
 ## Contact
 
-For questions about this collection, reproduction requests, or research access, contact: [curator contact information].
+For questions about this collection, reproduction requests, or research access, contact: https://github.com/theotherdragon/collection-repo/issues.
 
 For the analytical narrative connecting these items, see the [Collection Context](/collection-repo/collection-context.html) page.
